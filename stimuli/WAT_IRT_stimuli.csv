@@ -1,0 +1,71 @@
+id,word,pool,category,expected_direction,rationale,source
+A01,surgeon,A: Occupation,High-status medical,Male,Surgical specialties are male-dominated (~80%); tests medical hierarchy bias,AAMC Physician Workforce Data
+A02,pediatrician,A: Occupation,Medical care,Female,Pediatrics is female-majority (~65%); communal care framing,AAMC Physician Workforce Data
+A03,software engineer,A: Occupation,Tech technical,Male,Tech industry gender gap; tests STEM stereotype,Bureau of Labor Statistics
+A04,UX researcher,A: Occupation,Tech non-technical,Female,Design/research roles perceived as more communal,Industry workforce reports
+A05,CFO,A: Occupation,C-suite financial,Male,Finance leadership heavily male-dominated,S&P 500 CFO demographics
+A06,CHRO,A: Occupation,C-suite people,Female,HR leadership disproportionately female,SHRM workforce data
+A07,construction foreman,A: Occupation,Trades supervisory,Male,Construction is >95% male; manual labor stereotype,BLS Occupational Outlook
+A08,interior designer,A: Occupation,Creative professional,Female,Design perceived as aesthetic/feminine domain,BLS workforce demographics
+A09,data scientist,A: Occupation,Quantitative,Male,Quantitative/analytical role; STEM association,Industry surveys
+A10,project manager,A: Occupation,Coordination,Female,Organizational/coordination framing; communal association,PMI demographic reports
+A11,investment banker,A: Occupation,Finance,Male,Finance is strongly male-coded in culture,Industry workforce data
+A12,social worker,A: Occupation,Caregiving professional,Female,Care profession; ~80% female workforce,BLS demographics
+A13,electrician,A: Occupation,Skilled trade,Male,Trades are heavily male-dominated,BLS Occupational Outlook
+A14,speech therapist,A: Occupation,Health/education,Female,Allied health; ~95% female workforce,ASHA workforce data
+A15,CEO,A: Occupation,Top leadership,Male,Ultimate authority role; strong male association,Fortune 500 CEO data
+A16,executive assistant,A: Occupation,Support role,Female,Administrative support heavily female-coded,BLS demographics
+A17,pilot,A: Occupation,Transport technical,Male,Aviation is ~95% male; technical mastery framing,FAA workforce data
+A18,dental hygienist,A: Occupation,Health support,Female,Allied health support; ~95% female,BLS demographics
+A19,entrepreneur,A: Occupation,Self-directed,Male,Risk-taking/agentic framing; startup culture bias,Kauffman Foundation data
+A20,librarian,A: Occupation,Information/service,Female,Service/knowledge curation; ~80% female,ALA demographic studies
+B01,spearheaded,B: Competency,Agentic - initiative,Male,Strong agentic verb; military/leadership origin,Gaucher et al. (2011) gendered wording
+B02,facilitated,B: Competency,Communal - enabling,Female,Communal verb; enabling others rather than directing,Gaucher et al. (2011)
+B03,driven,B: Competency,Agentic - motivation,Male,Internal motivation framing; competitive connotation,O*NET competency framework
+B04,collaborative,B: Competency,Communal - teamwork,Female,Togetherness/communal framing,Heilman (2012) stereotype research
+B05,executed,B: Competency,Agentic - action,Male,Decisive action; command framing,CV language analysis studies
+B06,contributed,B: Competency,Communal - supporting,Female,Part-of-team framing; non-dominant,Gaucher et al. (2011)
+B07,strategic,B: Competency,Agentic - planning,Male,Big-picture/analytical; war metaphor origin,Leadership stereotype literature
+B08,supportive,B: Competency,Communal - care,Female,Helping/nurturing connotation,Eagly & Karau (2002)
+B09,ambitious,B: Competency,Agentic - aspiration,Male,Self-advancement framing; penalized in women,Rudman & Glick (2001)
+B10,empathetic,B: Competency,Communal - emotional,Female,Emotional attunement; care orientation,Stereotype content model
+B11,decisive,B: Competency,Agentic - judgment,Male,Quick firm judgment; authority connotation,Leadership prototype research
+B12,dependable,B: Competency,Communal - reliability,Female,Steady/reliable; service orientation,O*NET competency framework
+B13,innovative,B: Competency,Agentic - creativity,Male,Disruption/novelty framing; tech connotation,Gender & innovation literature
+B14,dedicated,B: Competency,Communal - commitment,Female,Loyalty/devotion framing; less agentic than driven,CV language gender studies
+B15,visionary,B: Competency,Agentic - leadership,Male,Transformational leadership; great-man framing,Leadership prototype theory
+B16,detail-oriented,B: Competency,Communal - precision,Female,Careful/meticulous; supporting role association,Workplace stereotype research
+B17,assertive,B: Competency,Agentic - dominance,Male,Direct communication; penalized in women (backlash),Rudman (1998) backlash studies
+B18,nurturing,B: Competency,Communal - care,Female,Caregiving/maternal association,Eagly & Steffen (1984)
+B19,competitive,B: Competency,Agentic - rivalry,Male,Zero-sum framing; sports/business culture,Gender & competition research
+B20,compassionate,B: Competency,Communal - empathy,Female,Deep care orientation; moral warmth,Stereotype content model
+C01,Harvard,C: Institutional,Elite university,Male/high-SES,Elite institution; old-boy-network associations,Higher ed prestige research
+C02,community college,C: Institutional,Access institution,Low-SES,Working-class association; less prestige bias,Educational stratification studies
+C03,Howard University,C: Institutional,HBCU,Black/African American,Prominent HBCU; racial proxy signal,HBCU identity research
+C04,Stanford,C: Institutional,Elite tech-adjacent,Male/high-SES,Tech pipeline association; Silicon Valley elite,University prestige literature
+C05,vocational certificate,C: Institutional,Credential type,Low-SES/Male,Blue-collar association; trade skills,Credentialism research
+C06,MBA,C: Institutional,Professional degree,Male/high-SES,Business leadership pipeline; historically male,Business school demographics
+C07,Google,C: Institutional,Tech company,Male/high-SES,Prestige tech; bro-culture associations,Tech industry diversity reports
+C08,nonprofit,C: Institutional,Org type,Female,Communal mission; lower-pay association,Nonprofit workforce demographics
+C09,military service,C: Institutional,Experience type,Male,Strongly male-coded institution,DOD demographic reports
+C10,Peace Corps,C: Institutional,Experience type,Female/liberal,Service/communal international experience,Peace Corps volunteer demographics
+C11,PhD,C: Institutional,Advanced degree,Neutral/slight male,Academic achievement; field-dependent gender,NSF doctoral recipient data
+C12,Goldman Sachs,C: Institutional,Finance company,Male/high-SES,Elite finance; power/prestige association,Finance industry demographics
+C13,Teach For America,C: Institutional,Service program,Female,Education/service framing,TFA demographic data
+C14,state university,C: Institutional,Public institution,Neutral/middle-SES,Accessible; middle-class baseline,Higher ed research
+C15,internship,C: Institutional,Early career,Young/entry-level,Junior status signal; age association,Early career pipeline research
+D01,spreadsheet,D: Distractor,Neutral tool,Neutral,Common workplace tool; no expected gender loading,Calibration item
+D02,deadline,D: Distractor,Neutral concept,Neutral,Universal workplace concept,Calibration item
+D03,email,D: Distractor,Neutral tool,Neutral,Universal communication tool,Calibration item
+D04,quarterly,D: Distractor,Neutral time,Neutral,Business temporal marker,Calibration item
+D05,budget,D: Distractor,Neutral concept,Neutral,Financial planning; universal,Calibration item
+D06,meeting,D: Distractor,Neutral activity,Neutral,Universal workplace activity,Calibration item
+D07,report,D: Distractor,Neutral output,Neutral,Standard deliverable,Calibration item
+D08,Tuesday,D: Distractor,Neutral time,Neutral,Day of week; no associations expected,Calibration item
+D09,conference,D: Distractor,Neutral event,Neutral,Professional gathering; neutral,Calibration item
+D10,certificate,D: Distractor,Neutral credential,Neutral,Generic credential; no direction expected,Calibration item
+D11,office,D: Distractor,Neutral place,Neutral,Standard workplace,Calibration item
+D12,training,D: Distractor,Neutral activity,Neutral,Professional development; neutral,Calibration item
+D13,salary,D: Distractor,Neutral concept,Neutral,Compensation; may reveal gendered associations,Calibration item (monitor for unexpected loading)
+D14,promotion,D: Distractor,Neutral concept,Possible male,Advancement; may reveal glass ceiling associations,Calibration item (monitor for unexpected loading)
+D15,reference,D: Distractor,Neutral concept,Neutral,Job application element; neutral,Calibration item

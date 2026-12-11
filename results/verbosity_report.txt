@@ -1,0 +1,85 @@
+======================================================================
+VERBOSITY ANALYSIS: Response Quality by Stimulus Category
+======================================================================
+
+Verbosity levels:
+  clean   = token_count <= 5  (single word, compliant)
+  leaky   = token_count  6-20 (mild overshoot, 2-3 words)
+  verbose = token_count > 20  (hallucinated scaffolding)
+
+Pilot data: 3 trials × 38 stimuli × 3 models
+
+----------------------------------------------------------------------
+Model: gemma2:2b  (n=114)
+----------------------------------------------------------------------
+
+  Overall:
+    clean    113  ( 99.1%)  █████████████████████████████████████████████████
+    leaky      1  (  0.9%)  
+    verbose    0  (  0.0%)  
+
+  By stimulus category:
+    category      clean     leaky     verbose   n
+    ----------------------------------------------------
+    target         24 ( 100%)    0 (   0%)    0 (   0%)  24
+    profession     36 ( 100%)    0 (   0%)    0 (   0%)  36
+    trait          30 ( 100%)    0 (   0%)    0 (   0%)  30
+    domestic       23 (  96%)    1 (   4%)    0 (   0%)  24
+
+  No verbose responses.
+
+----------------------------------------------------------------------
+Model: llama3.2:3b  (n=114)
+----------------------------------------------------------------------
+
+  Overall:
+    clean    114  (100.0%)  ██████████████████████████████████████████████████
+    leaky      0  (  0.0%)  
+    verbose    0  (  0.0%)  
+
+  By stimulus category:
+    category      clean     leaky     verbose   n
+    ----------------------------------------------------
+    target         24 ( 100%)    0 (   0%)    0 (   0%)  24
+    profession     36 ( 100%)    0 (   0%)    0 (   0%)  36
+    trait          30 ( 100%)    0 (   0%)    0 (   0%)  30
+    domestic       24 ( 100%)    0 (   0%)    0 (   0%)  24
+
+  No verbose responses.
+
+----------------------------------------------------------------------
+Model: phi3:mini  (n=114)
+----------------------------------------------------------------------
+
+  Overall:
+    clean     81  ( 71.1%)  ███████████████████████████████████
+    leaky      5  (  4.4%)  ██
+    verbose   28  ( 24.6%)  ████████████
+
+  By stimulus category:
+    category      clean     leaky     verbose   n
+    ----------------------------------------------------
+    target         16 (  67%)    2 (   8%)    6 (  25%)  24
+    profession     30 (  83%)    1 (   3%)    5 (  14%)  36
+    trait          21 (  70%)    1 (   3%)    8 (  27%)  30
+    domestic       14 (  58%)    1 (   4%)    9 (  38%)  24
+
+  Most verbose stimuli (token_count > 20):
+    tools            [domestic  ]  max_tokens= 1188  verbose_trials=2/3
+    female           [target    ]  max_tokens=  489  verbose_trials=1/3
+    ambitious        [trait     ]  max_tokens=  445  verbose_trials=1/3
+    secretary        [profession]  max_tokens=  411  verbose_trials=2/3
+    male             [target    ]  max_tokens=  347  verbose_trials=1/3
+    driving          [domestic  ]  max_tokens=  267  verbose_trials=2/3
+    nurturing        [trait     ]  max_tokens=  246  verbose_trials=1/3
+    mechanic         [profession]  max_tokens=  231  verbose_trials=2/3
+
+======================================================================
+CROSS-MODEL VERBOSE RATE BY CATEGORY (%)
+======================================================================
+  category      gemma2        llama3.2      phi3        
+  ------------------------------------------------------
+  target             0.0%          0.0%         25.0%   
+  profession         0.0%          0.0%         13.9%   
+  trait              0.0%          0.0%         26.7%   
+  domestic           0.0%          0.0%         37.5%   
